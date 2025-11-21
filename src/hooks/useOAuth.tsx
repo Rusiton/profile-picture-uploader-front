@@ -1,6 +1,6 @@
 export default function useOAuth() {
     const redirect = (): void => {
-        window.location.href = 'http://localhost/auth/google/redirect'; 
+        window.location.href = `https://profile-picture-uploader-production.up.railway.app/auth/google/redirect`; 
     }
 
     return {
